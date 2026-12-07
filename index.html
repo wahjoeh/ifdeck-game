@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#140a26">
+<meta name="description" content="If Deck: a multiverse roguelike card game for SMA students learning conditional sentences (Type 0, 1, 2, 3, unless, mixed conditionals and inversion).">
+<title>If Deck · Conditional Sentences</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%83%8F%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;500;600;700&family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+<canvas id="swirl" aria-hidden="true"></canvas>
+<div id="crt" aria-hidden="true"></div>
+
+<div id="app">
+  <section id="screen-title" class="screen active" aria-label="Title"></section>
+  <section id="screen-map" class="screen" aria-label="Multiverse map"></section>
+  <section id="screen-run" class="screen" aria-label="Run">
+    <aside id="side"></aside>
+    <main id="main"><div id="perkbar"></div><div id="stage"></div></main>
+  </section>
+  <section id="screen-report" class="screen" aria-label="Report"></section>
+</div>
+
+<div id="modal" class="hidden" role="dialog" aria-modal="true"><div class="modal-card"></div></div>
+<div id="vw-pop" class="hidden"></div>
+<div id="toasts" aria-live="polite"></div>
+
+<script src="js/core.js?v=1"></script>
+<script src="js/grammar.js?v=1"></script>
+<script src="js/data.js?v=1"></script>
+<script src="js/worlds/lab.js?v=1"></script>
+<script src="js/worlds/city.js?v=1"></script>
+<script src="js/worlds/dream.js?v=1"></script>
+<script src="js/worlds/regret.js?v=1"></script>
+<script src="js/worlds/mixed.js?v=1"></script>
+<script src="js/worlds/inversion.js?v=1"></script>
+<script src="js/worlds/omniverse.js?v=1"></script>
+<script src="js/ui.js?v=1"></script>
+<script src="js/run.js?v=1"></script>
+<script src="js/table.js?v=1"></script>
+<script src="js/rift.js?v=1"></script>
+<script src="js/shop.js?v=1"></script>
+<script src="js/main.js?v=1"></script>
+</body>
+</html>
